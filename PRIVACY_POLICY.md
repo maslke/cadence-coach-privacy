@@ -1,7 +1,7 @@
 # 步频助手 / Cadence Coach 隐私政策
 
 开发者：maslke  
-联系邮箱：fengdjhy@gmail.com  
+联系邮箱：cadencecoach.support@gmail.com\
 生效日期：2026-11-01
 
 适用包名：`com.maslke.cadence`。本政策对应当前版本的应用内隐私说明。
@@ -34,7 +34,7 @@
 
 ### 安全与政策更新
 
-开发者为 maslke，隐私问题或数据请求请联系 fengdjhy@gmail.com。应用使用 Android 应用沙箱保护本地数据，但任何存储方式都无法保证绝对安全。导出文件离开应用沙箱后，其安全性取决于您选择的位置和服务。功能或数据处理方式发生变化时，本说明会相应更新。
+开发者为 maslke，隐私问题或数据请求请联系 cadencecoach.support@gmail.com。应用使用 Android 应用沙箱保护本地数据，但任何存储方式都无法保证绝对安全。导出文件离开应用沙箱后，其安全性取决于您选择的位置和服务。功能或数据处理方式发生变化时，本说明会相应更新。
 
 ## English
 
@@ -64,4 +64,4 @@ Data Management lets you export CSV, export or restore a JSON backup, and clear 
 
 ### Security and policy updates
 
-The developer is maslke. For privacy questions or data requests, contact fengdjhy@gmail.com. The app relies on the Android app sandbox to protect local data, but no storage method can guarantee absolute security. After export, file security depends on the destination and service you choose. This policy will be updated when features or data practices change.
+The developer is maslke. For privacy questions or data requests, contact cadencecoach.support@gmail.com. The app relies on the Android app sandbox to protect local data, but no storage method can guarantee absolute security. After export, file security depends on the destination and service you choose. This policy will be updated when features or data practices change.
